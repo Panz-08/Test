@@ -9,7 +9,7 @@ otomatis.
 
 ## Fitur
 
-- Empat operasi aritmetika: tambah, kurang, kali, dan bagi.
+- Empat operasi aritmetika: tambah, kurang, kali, serta bagi.
 - Fungsi bantu `pangkat` dan `modulo` yang bisa diimpor dari `kal.py`.
 - Input angka desimal (`float`).
 - Penanganan input tidak valid tanpa membuat program berhenti.
